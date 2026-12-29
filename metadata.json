@@ -1,0 +1,8 @@
+{
+  "name": "Vanshraj Tours & Travels Booking",
+  "description": "Vanshraj Tours \u0026 Travels – 2+1 Luxury Sleeper Booking – 70 Coaches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
